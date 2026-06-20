@@ -3,7 +3,7 @@
 A full-stack data analysis project tracking GDP Growth, Inflation, and Unemployment 
 across 5 Sub-Saharan African economies (2000–2023), progressing through four tools: 
 **Excel → SQL → R → Python**.
-
+![Dashboard Screenshot](dashboard_screenshot.png)
 ## 📊 Project Overview
 
 **Data Source:** World Bank — World Development Indicators  
